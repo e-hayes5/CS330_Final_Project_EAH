@@ -5,7 +5,6 @@ public class Harness{
         ThreadMXBean bean = ManagementFactory.getThreadMXBean();
         int[] sizes = {25, 100, 500, 1000, 5000, 10000};
         int trials = 10;
-
     
         double[] selectionMean = new double[sizes.length];
         long[] selectionBestAll = new long[sizes.length];

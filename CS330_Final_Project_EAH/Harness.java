@@ -6,7 +6,7 @@ public class Harness{
         int[] sizes = {25, 100, 500, 1000, 5000, 10000};
         int trials = 10;
 
-        // Results saved for each size, then printed as two tables at the end
+    
         double[] selectionMean = new double[sizes.length];
         long[] selectionBestAll = new long[sizes.length];
         long[] selectionWorstAll = new long[sizes.length];
